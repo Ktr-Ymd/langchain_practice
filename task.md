@@ -1,0 +1,23 @@
+# タスクリスト
+
+- [x] プロジェクト構成の作成 (task.md, implementation_plan.md, フォルダ構成) <!-- id: 0 -->
+- [x] 環境構築 (venv, requirements.txt, .env, .gitignore) <!-- id: 1 -->
+- [x] テストデータ（レシピ集）の作成 (input/recipes.txt) <!-- id: 2 -->
+- [x] Streamlitアプリの基本実装 (src/app.py) <!-- id: 3 -->
+- [x] RAGパイプラインの実装と可視化 <!-- id: 4 -->
+- [x] アプリの汎用化・改良 <!-- id: 12 -->
+    - [x] 複数ファイル/形式(.txt, .md)のアップロード機能実装 <!-- id: 13 -->
+    - [x] レシピ特化ロジックの削除・汎用化 <!-- id: 14 -->
+    - [x] プロンプトの汎用化 <!-- id: 15 -->
+- [x] 各工程の出力保存機能 <!-- id: 16 -->
+    - [x] タイムスタンプ付きファイル保存処理の実装 (src/app.py) <!-- id: 17 -->
+- [x] Advanced RAG機能の実装 (Phase 2) <!-- id: 18 -->
+    - [x] アプリ構成の変更（Basic/Advanced選択機能） <!-- id: 19 -->
+    - [x] 依存ライブラリの追加 (rank_bm25, janome/sudachi 等) <!-- id: 20 -->
+    - [x] Advanced RAG Pipelineの実装 <!-- id: 21 -->
+        - [x] Hybrid Search (BM25 + Chroma) <!-- id: 22 -->
+        - [x] Multi-Query Retriever <!-- id: 23 -->
+        - [x] HyDE (Hypothetical Document Embeddings) <!-- id: 24 -->
+        - [x] Reranking (Optional/Proposal) <!-- id: 25 -->
+- [x] 動作確認・修正 (walkthrough.md) <!-- id: 11 -->
+- [x] プロジェクト整理・GitHub準備 (README.md, 不要ファイル削除) <!-- id: 26 -->
